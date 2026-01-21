@@ -1,0 +1,265 @@
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", sans-serif;
+  background: #ffffff;
+  color: #0f172a;
+}
+
+.app-bg {
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+.app-container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.header {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.header p {
+  color: #475569;
+}
+
+.tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+  justify-content: center;
+}
+
+.tab {
+  padding: 10px 22px;
+  border-radius: 12px;
+  border: none;
+  background: #e5e7eb;
+  cursor: pointer;
+  font-weight: 600;
+  color: #0f172a;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.tab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.25);
+  background: #dbeafe;
+}
+
+.tab.active {
+  background: linear-gradient(135deg, #2567b9, #2567b9);
+  color: white;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.35);
+}
+
+.card {
+  background: #eeeeee;
+  border-radius: 16px;
+  padding: 24px;
+  margin-top: 24px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+.control-row {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: center;
+}
+
+select {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #c7d2fe;
+  background: #f8fafc;
+}
+
+.primary-btn {
+  padding: 12px 22px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #2567b9, #2567b9);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.primary-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.35);
+}
+
+.info {
+  margin-top: 16px;
+  color: #475569;
+  text-align: center;
+}
+
+.error {
+  color: #dc2626;
+  text-align: center;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.comparison-table th {
+  background-color: #2567b9;
+  border: 1px solid #143a67;
+  padding: 12px;
+  color: #ffffff;
+}
+
+.comparison-table td {
+  border: 1px solid #143a67;
+  padding: 12px;
+  color: #1e293b;
+}
+
+.comparison-table tbody tr:nth-child(even) {
+  background-color: #fafafa;
+}
+
+.charts-row {
+  display: flex;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.chart-card {
+  flex: 1;
+  height: 360px;
+  background: linear-gradient(180deg, #2567b9, #143a67);
+  border-radius: 18px;
+  padding: 5px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.chart-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 45px rgba(59, 130, 246, 0.35);
+}
+
+.chart-title {
+  text-align: center;
+  color: #eff0f1;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.chart-wrapper {
+  height: 330px;
+}
+
+.ai-card {
+  border-left: 6px solid #2567b9;
+}
+
+.result-card {
+  border-left: 6px solid #2567b9;
+}
+
+.control-card {
+  border-left: 6px solid #2567b9;
+}
+
+.ai-box {
+  background: #f1f5f9;
+  padding: 16px;
+  margin-top: 12px;
+  border-radius: 12px;
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ai-box:hover {
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.best-model-box {
+  background: #f1f5f9;
+}
+
+.ai-section h4 {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.ai-section ul {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 0;
+}
+
+.valve-theme .result-card,
+.valve-theme .control-card,
+.valve-theme .ai-card {
+  border-left: 6px solid #2567b9;
+}
+
+.pump-theme .result-card,
+.pump-theme .control-card,
+.pump-theme .ai-card {
+  border-left: 6px solid #2567b9;
+}
+
+.pump-theme .chart-card {
+  background: linear-gradient(180deg, #2567b9, #143a67);
+}
+
+.pump-theme .chart-title {
+  color: #ecfdf5;
+}
+
+.pump-theme .comparison-table th {
+  background-color: #2567b9;
+  border: 1px solid #143a67;
+}
+
+.pump-theme .comparison-table td {
+  border: 1px solid #143a67;
+  padding: 12px;
+  color: #1e293b;
+}
+
+.compressor-theme .result-card,
+.compressor-theme .control-card,
+.compressor-theme .ai-card {
+  border-left: 6px solid #2567b9;
+}
+
+.compressor-theme .chart-card {
+  background: linear-gradient(180deg, #2567b9, #143a67);
+}
+
+.compressor-theme .chart-title {
+  color: #eff0f1;
+}
+
+.compressor-theme .comparison-table th {
+  background-color: #2567b9;
+  border: 1px solid #143a67;
+}
+
+.compressor-theme .comparison-table td {
+  border: 1px solid #143a67;
+  color: #1e293b;
+}

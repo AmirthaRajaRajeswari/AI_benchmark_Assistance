@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Builds
+build/
+dist/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# Generated files
+*.pdf
+*.xlsx
+*.csv
+
+# Uploads / temp
+uploads/
+processed/
+output/
+tmp/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
